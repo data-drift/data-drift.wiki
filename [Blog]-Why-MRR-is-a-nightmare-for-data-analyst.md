@@ -122,7 +122,7 @@ The subscription fees might be prorated based on the subscription date. For exam
 Get the “period where the subscription was active” probably involves complex modelisation with snapshot or slowly changing dimension.‍
 
 <p align="center"> 
-  <img src="https://github.com/data-drift/data-drift/assets/47326722/47326722/01a5aad6-a4f2-43ca-8392-8e7f31b3ee9b" width="600" >
+  <img src="https://github.com/data-drift/data-drift/assets/47326722/01a5aad6-a4f2-43ca-8392-8e7f31b3ee9b" width="600" >
 </p>
 
 #‍## 3 — Discounts and offers
