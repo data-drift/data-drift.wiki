@@ -138,12 +138,12 @@ What’s really fun about discounts is that:
 - (bonus: you rarely have a nice discount table, they are buried in an event table in JSON format)
 
 <p align="center"> 
-  <img src="https://github.com/data-drift/data-drift/assets/68e40cac-0e85-4929-87ed-93c5d8028062" width="600" >
+  <img src="https://github.com/data-drift/data-drift/assets/47326722/68e40cac-0e85-4929-87ed-93c5d8028062" width="600" >
 </p>
 *Exemple from Chargebee API documentation “applying-multiple-coupons-and-manual-discounts-to-a-subscription”.
 
 <p align="center"> 
-  <img src="https://github.com/data-drift/data-drift/assets/dcb97970-f10b-4074-b00b-e5270e09e645" width="600" >
+  <img src="https://github.com/data-drift/data-drift/assets/47326722/dcb97970-f10b-4074-b00b-e5270e09e645" width="600" >
 </p>
 
 ## #4 — Dates
