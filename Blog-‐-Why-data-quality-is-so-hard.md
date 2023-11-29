@@ -1,4 +1,4 @@
-Delivering high-quality data. Data teams know this. They experience it everyday. Yet, it’s also difficult to explain specifically the reasons that make it so to non-data people.
+Delivering high-quality data is hard. Data teams know this. They experience it everyday. Yet, it’s also difficult to explain specifically the reasons that make it so to non-data people.
 
 In this article, we deep dive into why data quality is so hard (and what to do about it). A lot of the ideas expand from [this great article](https://airbyte.com/blog/data-quality-issues) from [Ari](https://www.linkedin.com/in/arimbr/) published on the [Airbyte](https://github.com/airbytehq/airbyte) blog. It explores why quality is harder (and less mature) in the data world than in the software world. If you’re interested in data quality, make sure you read it as well.
 
