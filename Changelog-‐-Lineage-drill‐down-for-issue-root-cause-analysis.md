@@ -22,4 +22,4 @@ Lineage drill-down works by adding a monitor where your metric is computed. For 
 
 As we said, root cause analysis of data issues is hard and time-consuming. Datadrift provides analytics team with an open-source solution for faster and simpler troubleshooting.
 
-Find here the [documentation](https://pypi.org/project/driftdb/)to get started with lineage drill-down.
+Find here the [documentation](https://pypi.org/project/driftdb/) to get started with lineage drill-down.
