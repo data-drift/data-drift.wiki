@@ -25,7 +25,7 @@ A *moving* metric has a lot of appeal. It’s pretty straightforward intellectua
 Yet, *moving* metrics are hard to trust and work in practice. Measurements that are mutable lead to questions from stakeholders. They have hard time understanding reports and run analysis. Patterns or growth rates can indeed be very different between two points in time. [Trust is impacted](https://www.data-drift.io/blog/why-data-consumers-do-not-trust-your-reporting-and-you-might-not-even-know-it).
 
 > Our client is an insurance company. They have a 60 day post-sale reporting window where if a policy was cancelled it would change sales reporting.
-Engineer*, Perchinsights*
+Engineer @ Perchinsights
 > 
 
 The *non-moving* metric solves this problem. By definition it ignores any updates after the measurement. It shows the “truth” as of the date of the measurement. It’s much easier to work with for data consumers. 
@@ -45,7 +45,7 @@ Lead Data Analyst @ Cityscoot
 The second struggle is reconciliation. More metrics lead to reconciliation issues. The typical use case is to decompose the differences between 2 measurements and understand what happened. In our *monthly bookings* example, teams will typically want to understand the gap caused by cancellations or other events updating the number of bookings after the measurement date. This is what I call “metric audit”. It’s very time-consuming and often ends up in frustrating SQL archeology.
 
 > Every month, 1 data analyst on my team spends 2 days bridging gaps between previously reported revenues and newly reported revenues for the same month.
-Lead Data Analyst, Qonto
+Lead Data Analyst @ Qonto
 > 
 
 The last is a technical struggle. *Non-moving* metrics requires modelisation techniques and engineering so that measurement are immutable. It might involve slowly changing dimensions (type II) to know the period for which a dimension is valid, and thus ignore it if the change happened after the measurement date. Another approach is to snapshot (or “hardcode”) the measurement so it will not move by design. Let’s deep dive into *bitemporal modeling* to keep track of updates impacting your metrics.
